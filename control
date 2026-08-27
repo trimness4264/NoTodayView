@@ -1,0 +1,9 @@
+Package: moe.yuigahama.notodayview
+Name: NoTodayView
+Version: 0.1.5
+Architecture: iphoneos-arm64
+Description: Disable Today View
+Maintainer: Yuigahama Yui
+Author: Yuigahama Yui
+Section: Tweaks
+Depends: mobilesubstrate
